@@ -19,7 +19,7 @@
 
 ## 名称
 
-Flowerest 一词源于 Minecraft 服务器 **[Creating](mc.czzzz.work)** 中的一座城市——**花地市**。
+Flowerest 一词源于 Minecraft 服务器 **[Creating](https://mc.czzzz.work)** 中的一座城市——**花地市**。
 
 这座城市坐落于繁花森林之中，因遍地盛开的鲜花而得名。其英文名由我以 **Flower**（花）与 **-est**（英语最高级后缀）组合而成，是一个富有想象力的自造词。
 
